@@ -1,0 +1,6 @@
+{
+  "name": "Visual Task Factory",
+  "description": "Automated visual reasoning benchmark platform for Frontier AI Hackathon 2026. Generates synthetic charts and geometric scenes with deterministic ground-truth answers, independent verification, and multimodal AI model evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
